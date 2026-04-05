@@ -1,0 +1,155 @@
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.history-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 2rem;
+}
+
+.clear-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.clear-button:hover {
+    background-color: #c82333;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.calculations-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 14px;
+}
+
+.calculations-table th {
+    background-color: #f8f9fa;
+    color: #495057;
+    font-weight: 600;
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 2px solid #dee2e6;
+    white-space: nowrap;
+}
+
+.calculations-table td {
+    padding: 12px;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+.calculations-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.calculations-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Column-specific styling */
+.calculations-table td:nth-child(1) {
+    font-size: 13px;
+    color: #6c757d;
+}
+
+.calculations-table td:nth-child(2),
+.calculations-table td:nth-child(5) {
+    font-weight: 600;
+    color: #28a745;
+}
+
+.calculations-table td:nth-child(3),
+.calculations-table td:nth-child(4) {
+    text-align: center;
+}
+
+.view-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 12px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    font-size: 12px;
+}
+
+.view-link:hover {
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+}
+
+.history-summary {
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* Empty state styling */
+.history p {
+    text-align: center;
+    color: #6c757d;
+    font-size: 16px;
+}
+
+.history p a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.history p a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .history {
+        padding: 15px;
+    }
+    
+    .history-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .history-header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .calculations-table {
+        font-size: 12px;
+    }
+    
+    .calculations-table th,
+    .calculations-table td {
+        padding: 8px 6px;
+    }
+    
+    .view-link {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+}

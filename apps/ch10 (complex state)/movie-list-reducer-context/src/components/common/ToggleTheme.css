@@ -1,0 +1,4 @@
+.toggle-theme {
+    padding: 1rem;
+    margin-top: auto; /* pushes it to the bottom of containing element */
+}

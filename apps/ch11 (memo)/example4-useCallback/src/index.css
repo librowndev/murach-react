@@ -1,0 +1,35 @@
+/* reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* custom properties for theme colors */
+/* Light theme (default) */
+:root {
+    --body-color: #f0f0f0;
+    --main-color: white;
+    --side-color: aliceblue;
+    --border-color: darkslategray;
+    --accent-color: #E0F0FA;
+    --text-color: #000;
+    --link-color: rebeccapurple;
+}
+/* Dark theme */
+.dark {
+    --main-color: #36454F;
+    --side-color: #1e1e1e;
+    --border-color: lightgray;
+    --accent-color: #4a90e2;
+    --text-color: #f0f0f0;
+    --link-color: lavender;
+}
+
+body {
+    background-color: var(--body-color);
+    width: 80%;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}

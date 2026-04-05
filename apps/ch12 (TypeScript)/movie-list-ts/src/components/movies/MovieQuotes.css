@@ -1,0 +1,9 @@
+.movie-quotes {
+    background-color:  var(--accent-color-2);
+    font-size: 1rem;
+    padding: 0.5rem;
+    letter-spacing: 0.5px;
+    & p {
+        padding: 0.5rem 0;
+    }
+}

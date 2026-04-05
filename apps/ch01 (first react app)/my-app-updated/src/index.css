@@ -1,0 +1,22 @@
+/* Simple CSS Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Global Styles */
+body {
+    width: 80%;
+    margin: 0 auto;
+    font-family: sans-serif;
+    background: #f0f0f0;
+    color: #333;
+    line-height: 1.6;
+    text-align: center;
+    min-height: 100vh;   /* Ensures body fills the viewport */
+}
+
+#root {
+    min-height: 100vh;   /* Ensures React app fills the body */
+}

@@ -1,0 +1,34 @@
+
+:root {
+    --nav-bg: black;
+    --nav-color: white;
+}
+
+.navbar {
+    position: relative;
+    background-color: var(--nav-bg); 
+    color: var(--nav-color);
+}
+
+.nav-menu {
+    position: static;
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    background-color: var(--nav-bg); 
+    & a {
+        display: block;
+        padding: 0.25em 1em;
+        margin: 0.25em;
+        text-decoration: none;
+        color: var(--nav-color);
+        font-weight: bold;
+        &.active {
+            background-color: var(--nav-color);  /* reverse colors */
+            color: var(--nav-bg);
+            border-radius: 4px;
+            &:hover { text-decoration: none; }
+        }
+        &:hover { text-decoration: underline; }
+    }
+}

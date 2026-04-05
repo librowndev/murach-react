@@ -1,0 +1,53 @@
+/* CSS for app */
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+/* CSS for main content area */
+.main-content {
+    background-color: var(--main-color);
+    padding: 1rem;
+}
+
+/* CSS for header section */
+.header {
+    background-color: var(--accent-color);
+    color: var(--accent-text);
+    padding: 1rem 0;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+/* CSS for footer section */
+.footer {
+    background-color:  var(--accent-color);
+    color: var(--accent-text);
+    padding: 1rem 0;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+/* CSS for play list */
+.song-list {
+    list-style: none;
+    padding: 1rem;
+}
+
+.song {
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    background-color:var(--list-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}

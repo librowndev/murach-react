@@ -1,0 +1,16 @@
+/* CSS for app */
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+/* CSS for main content area */
+.main-content {
+    background-color: var(--main-color);
+    padding: 1rem;
+}

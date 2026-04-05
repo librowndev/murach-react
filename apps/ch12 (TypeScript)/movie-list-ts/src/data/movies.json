@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "The Shawshank Redemption",
+    "year": 1994,
+    "stars": 5
+  },
+  {
+    "id": 2,
+    "name": "The Godfather",
+    "year": 1972,
+    "stars": 5
+  },
+  {
+    "id": 3,
+    "name": "The Dark Knight",
+    "year": 2008,
+    "stars": 3
+  },
+  {
+    "id": 5,
+    "name": "Forrest Gump",
+    "year": 1994,
+    "stars": 4,
+    "mode": "edit"
+  },
+  {
+    "id": 6,
+    "name": "The Wizard of Oz",
+    "year": 1939,
+    "stars": 0,
+    "mode": "edit"
+  }
+]
